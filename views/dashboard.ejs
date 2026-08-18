@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/dashboard.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1>Products Store</h1>
+        <button class="logout-btn">Logout</button>
+    </nav>
+    <main class="dashboard">
+        <h1>Products</h1>
+        <div class="products-container">
+            <% products.forEach(product => { %>
+                <div class="product-card">
+                    <img src="<%= product.thumbnail %>" alt="<%= product.title %>">
+                    <h2><%= product.title %></h2>
+                    <p class="description"><%= product.description %></p>
+                    <p class="price">$<%= product.price %></p>
+                    <p class="rating">Rating: <%= product.rating %></p>
+                </div>
+            <% }) %>
+        </div>
+    </main>
+</body>
+</html>
