@@ -24,7 +24,7 @@ app.post("/login" , (req,res)=>{
     if(email == "abhi@gmail.com" && password== "abhi12"){
         res.redirect("dashboard");
     } else {
-        res.send("Invalid Credentials");
+        res.send("Invalid Credent");
     }
 });
 
